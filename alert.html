@@ -198,7 +198,7 @@
         <p>Patients at a hospital sometimes need help from their nurses, but the nurses can't be with them all the time. What if we could build an alert button to call a nurse or doctor? Share your ideas on how an alert button could be helpful in a hospital. Type your thoughts below and be part of our word cloud!</p>
 
         <!-- Word Cloud Image Placeholder -->
-        <img id="wordCloud" src="" alt="Word Cloud will appear here">
+        <p id="wordCloudStatus">Loading word cloud...</p><img id="wordCloud" alt="Word cloud" style="display:none" onload="this.style.display='';document.getElementById('wordCloudStatus').style.display='none'">
 
         <div class="nav-buttons">
             
@@ -523,7 +523,7 @@
 
             } catch (error) {
                 console.error('Error:', error);
-                document.getElementById('wordCloud').alt = 'Failed to load word cloud';
+                document.getElementById('wordCloudStatus').textContent = 'Word cloud failed to load';
             }
         }
 

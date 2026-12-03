@@ -197,7 +197,7 @@
         <p>Waste centre staff sometimes need to get sort rubbish when people put things in the wrong bins. What if we could build a robot to do it for them? Share your ideas on how a robot that could identify different kinds of waste could help at a recycling centre. Type your thoughts below and be part of our word cloud!</p>
 
         <!-- Word Cloud Image Placeholder -->
-        <img id="wordCloud" src="" alt="Word Cloud will appear here">
+        <p id="wordCloudStatus">Loading word cloud...</p><img id="wordCloud" alt="Word cloud" style="display:none" onload="this.style.display='';document.getElementById('wordCloudStatus').style.display='none'">
 
         <div class="nav-buttons">
             
@@ -512,7 +512,7 @@
 
             } catch (error) {
                 console.error('Error:', error);
-                document.getElementById('wordCloud').alt = 'Failed to load word cloud';
+                document.getElementById('wordCloudStatus').textContent = 'Word cloud failed to load';
             }
         }
 
